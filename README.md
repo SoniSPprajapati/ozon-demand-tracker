@@ -115,7 +115,7 @@ Reference templates: [.env.example](./.env.example), [server/.env.example](./ser
 
 | Variable | Default | Description |
 |---|---|---|
-| `VITE_API_URL` | `http://localhost:5000/api` | Base URL for all backend API requests |
+| `VITE_API_URL` | `/api` | Base URL for backend API requests (proxied to port 5000 by Vite in dev; works locally & in Codespaces) |
 
 ---
 
