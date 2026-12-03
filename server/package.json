@@ -1,0 +1,26 @@
+{
+  "name": "ozon-demand-tracker-server",
+  "version": "1.0.0",
+  "description": "Backend API and data collection worker for Ozon.ru Trend & Search-Demand Dashboard",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed:mock": "node src/scripts/seedMock.js",
+    "test:phase1": "node src/scripts/verifyPhase1.js",
+    "test:phase2": "node src/scripts/verifyPhase2.js",
+    "test:google-trends": "node src/scripts/verifyGoogleTrends.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "google-trends-api": "^4.9.2",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^3.0.3",
+    "undici": "^7.2.3"
+  }
+}
